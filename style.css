@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #070707;
+    margin: 0;
+    padding: 20px;
+}
+
+.moviesection {
+    background-color: red;
+    max-width: 800px;
+    margin: auto;
+}
+
+.searchmovie {
+    background-color: #0e0d0d;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.searchmovie input {
+    flex: 1;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.searchmovie button {
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.moviecard {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.movieimg img {
+    width: 150px;
+    height: auto;
+    border-radius: 4px;
+}
